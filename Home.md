@@ -53,5 +53,5 @@
   * http://slides.com/stefankutko/nodejs-microservices-event-sourcing-cqrs inspiration for this design.
 
 ## Random stuff that would be fun to try
-* Eddybeacons/ibeacons in the makerspace to support location based information in the app - Walk up to the machine and get information about it, no need to lookup information about machine, automatic login and so on... Could also be used as indoor location tracking if you get lost.
+* Eddybeacons/ibeacons in the makerspace to support location based information in the app - Walk up to the machine and get information about it, no need to lookup information about machine, automatic login and so on... Could also be used as indoor location tracking if you get lost. Or as indoor navigation for your awesome robot...
 * NFC access at all machines, you need to tap a phone/badge or other NFC device to access the machine / could enroll any NFC capable device to be able to use it.
