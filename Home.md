@@ -51,3 +51,7 @@
   * Use Servicebus for interface between server part and event sourced backend
   * Backend made up of microservices that listens on commands, and writes new events into register, or trigger new events for other services like update ldap database.
   * http://slides.com/stefankutko/nodejs-microservices-event-sourcing-cqrs inspiration for this design.
+
+## Random stuff that would be fun to try
+* Eddybeacons/ibeacons in the makerspace to support location based information in the app - Walk up to the machine and get information about it, no need to lookup information about machine, automatic login and so on... Could also be used as indoor location tracking if you get lost.
+* NFC access at all machines, you need to tap a phone/badge or other NFC device to access the machine / could enroll any NFC capable device to be able to use it.
