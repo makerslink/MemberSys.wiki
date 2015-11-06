@@ -5,7 +5,7 @@
 * Member register
   * Should only contain events concerning members
     * New user
-    * Password changed
+    * ~~~Password changed~~~
     * Payment accepted
     * Membership date updated
     * Machine certified
@@ -16,6 +16,9 @@
   * Machine certifications
   * Membership valid
   * Authentication
+* Payment system
+  * Integration with payment system, to add payments to user
+  * Possible to link app to trigger payment app
 * Interfaces (web/app/...)
   * User databases
     * User profiles with attributes the user fills in
@@ -30,6 +33,7 @@
         * Add more ...
   * Information elements
     * How to become a member / signup - public
+      * Facebook/Google/Github/Password possible signup possibilities
     * Current Makerspace events - public
     * Member events - current user only
     * User profile show/edit - current user only
