@@ -5,7 +5,7 @@
 * Member register
   * Should only contain events concerning members
     * New user
-    * ~~~Password changed~~~
+    * ~~Password changed~~
     * Payment accepted
     * Membership date updated
     * Machine certified
