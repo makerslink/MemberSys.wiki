@@ -49,6 +49,7 @@
 * Proposal (first draft)
   * Register with event sourcing and cqrs, with mongodb or eventstore, and sourced-repo-mongo / sourced npm modules.
   * User database mongodb (could be same as db, or split)
+  * User account login could use http://passportjs.org/, not tried it yet, but looks good.
   * Access database, some ldap implementation. ApacheDS looks interesting.
   * Interface could be implemented in nodejs with React, and React native for android/iphone apps
   * Use React relay for communication between client and server parts of interface.
