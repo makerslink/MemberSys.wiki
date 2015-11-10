@@ -43,6 +43,7 @@
     * List machine certification - current user only
     * Certify user to use machine - Machine responsible
     * Approve payment - Treasurer
+    * Label maker interface - members only.
     * Add more ...
 
 ## Ideas for what technology to use.
